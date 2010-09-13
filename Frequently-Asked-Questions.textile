@@ -1,6 +1,6 @@
 h2. TODO states (like TODO, DONE, etc) are not colored properly
 
-This situation most likely occurs If you are not using Org-mode integration (org-mobile-push and pull).  You will need to place lines like the following in the Org-file you link to from MobileOrg (typically index.org):
+This situation most commonly occurs if you are not using Org-mode integration (org-mobile-push and pull).  You will need to place lines like the following in the Org-file you link to from MobileOrg (typically index.org):
 
 <pre><code>#+TODO: TODO | DONE
 #+TODO: INVOICE SENT | RECEIVED</code></pre>
