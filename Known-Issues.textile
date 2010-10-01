@@ -17,3 +17,5 @@ be at your hand.
 
 Maybe MobileOrg could detect this? If there is just nothing but an empty mobileorg.org
 and stock index.org provide a more helpful note that there seem to be no agenda files?
+
+_Thanks for sharing your experience.  I'll identify this state and let the user know what next step to take, it should be in the next release._
