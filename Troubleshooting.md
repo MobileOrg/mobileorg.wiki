@@ -5,7 +5,7 @@ Starting with version 1.6.0 and above MobileOrg in the App Store is technically 
 If you are seeing an 'Unable to Sync' error please try the following steps:
 
 1. Uninstall MobileOrg from your device and delete it from your iTunes Apps.
-2. Delete the App from your authortized apps in Dropbox: https://www.dropbox.com/account#applications
+2. Delete the App from your authorized apps in Dropbox: https://www.dropbox.com/account#applications
 3. In your .emacs, change the value of `org-mobile-directory` to `"~/Dropbox/Apps/MobileOrg"`, and reevaluate it (on the same line, type `C-e`, then `C-x C-e`).
 4. Inside your `~/Dropbox` folder, **delete** the MobileOrg folder. If you have a `~/Dropbox/Apps/MobileOrg` folder, **delete** the MobileOrg folder there too. (Of course, **don't** delete the Apps folder if you use other apps in your Dropbox!) This is important. Old MobileOrg folders/files must be removed from your Dropbox folder before you resync/restage your org files.
 5. Reinstall MobileOrg from the App Store.
